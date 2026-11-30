@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fizika darslari</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700;800&display=swap">
+<style>
+:root{
+  --bg:#f5f7fa; --grid:#dbe3ee; --ink:#12203a; --muted:#5a6a85;
+  --card:#ffffff; --line:#c9d4e3; --accent:#1d4ed8; --accent-ink:#ffffff; --test:#c2410c;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e1626; --grid:#1a2740; --ink:#e8eef9; --muted:#9db0cf;
+    --card:#152139; --line:#2b3d5f; --accent:#7aa2ff; --accent-ink:#0e1626; --test:#fb923c;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{
+  margin:0; font-family:"Onest",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:var(--ink); background-color:var(--bg);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:24px 24px; line-height:1.5;
+}
+main{max-width:760px; margin:0 auto; padding:28px 18px 48px}
+.ruler{
+  height:18px; margin-bottom:18px; border-bottom:2px solid var(--ink);
+  background:
+    repeating-linear-gradient(90deg,var(--ink) 0 1px,transparent 1px 12px) bottom/100% 8px no-repeat,
+    repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 60px) bottom/100% 16px no-repeat;
+}
+h1{font-size:clamp(2.6rem,12vw,4.4rem); line-height:1; margin:0 0 10px; font-weight:800; letter-spacing:-.03em}
+header p{margin:0 0 18px; color:var(--muted); max-width:46ch}
+#q{
+  width:100%; padding:12px 14px; font:inherit; color:var(--ink); background:var(--card);
+  border:1px solid var(--line); border-radius:6px;
+}
+#q:focus-visible{outline:3px solid var(--accent); outline-offset:2px}
+section{margin-top:28px}
+h2{font-size:1.05rem; font-weight:700; margin:0 0 10px; padding-bottom:6px; border-bottom:1px solid var(--line)}
+h3{font-size:.9rem; font-weight:700; color:var(--muted); margin:16px 0 8px}
+ul{list-style:none; margin:0; padding:0; display:grid; gap:8px}
+@media (min-width:640px){ul{grid-template-columns:1fr 1fr}}
+a.lesson{
+  display:flex; align-items:center; gap:12px; min-height:52px; padding:8px 12px;
+  background:var(--card); border:1px solid var(--line); border-left:4px solid var(--accent);
+  border-radius:6px; color:var(--ink); text-decoration:none; font-weight:500;
+}
+a.lesson.test{border-left-color:var(--test)}
+a.lesson:hover{border-color:var(--accent)}
+a.lesson:focus-visible{outline:3px solid var(--accent); outline-offset:2px}
+.n{
+  flex:none; min-width:2.2em; text-align:center; font-weight:800; font-size:.9rem;
+  color:var(--accent-ink); background:var(--accent); border-radius:4px; padding:2px 6px;
+}
+.test .n{background:var(--test); color:#fff}
+.hide{display:none}
+#none{margin-top:24px; color:var(--muted)}
+footer{margin-top:36px; color:var(--muted); font-size:.85rem}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="ruler" aria-hidden="true"></div>
+    <h1>Fizika</h1>
+    <p>Barcha darslar bir joyda. Kerakli darsni qidiring yoki ro’yxatdan tanlang.</p>
+    <input id="q" type="search" placeholder="Dars nomini qidiring…" aria-label="Qidirish" autocomplete="off">
+  </header>
+  <div id="list"></div>
+  <p id="none" class="hide">Hech narsa topilmadi.</p>
+  <footer>Fizika darslari</footer>
+</main>
+<script>
+var DATA=[
+{h:"1-chorak",g:[{i:[
+["01-fizik-hodisalar.html","Fizik hodisalar"],
+["02-muhim-tamoyillar.html","Muhim tamoyillar"],
+["03-konikmalar.html","Ko’nikmalar"],
+["04-laboratoriya-jihozlari.html","Laboratoriya jihozlari"],
+["05-texnika-xavfsizligi.html","Texnika xavfsizligi"],
+["06-fizika-va-texnologiya.html","Fizika va texnologiya"],
+["07-nazorat-ishi-1.html","Nazorat ishi 1"],
+["08-nima-uchun-olchash.html","Nima uchun o’lchash kerak?"],
+["09-kattaliklar-xbs.html","Kattaliklar va XBS"]]}]},
+{h:"2-chorak",g:[{i:[
+["10-uzunlikni-olchash.html","Uzunlikni o’lchash"],
+["11-yuzani-olchash.html","Yuzani o’lchash"],
+["12-inson-tanasi-uzunligi.html","Inson tanasi uzunligi"],
+["13-nazorat-ishi-2.html","Nazorat ishi 2"],
+["14-xatolar-ustida-ishlash.html","Xatolar ustida ishlash"],
+["fizika_1_hajm.html","Hajm"],
+["fizika_2_massa.html","Massa"],
+["fizika_3_vaqt.html","Vaqt"],
+["fizika_4_mexanik_harakat.html","Mexanik harakat"],
+["fizika_5_tezlik.html","Tezlik"],
+["fizika_6_tezlikni_olchash.html","Tezlikni o’lchash"],
+["fizika_7_grafiklar.html","Grafiklar"],
+["fizika_7_2chorak.html","2-chorak takrorlash"],
+["fizika_7_BSB_tayyorlov.html","BSB tayyorlov"],
+["fizika_7_CHSB_tayyorlov.html","CHSB tayyorlov"]]}]},
+{h:"3-chorak",g:[
+{t:"Kuchlar",i:[
+["01_kuchlar.html","Kuchlar"],
+["02_kuch_qiymati_yonalishi (2).html","Kuchning qiymati va yo’nalishi"],
+["03_gravitatsiya_kuchi (2).html","Gravitatsiya kuchi"],
+["04_ishqalanish_kuchi (1).html","Ishqalanish kuchi"],
+["05_havo_qarshiligi (2).html","Havo qarshiligi"],
+["06_elastiklik_kuchi (1).html","Elastiklik kuchi"],
+["08_laboratoriya_prujina_bikrligi (1).html","Laboratoriya: prujina bikrligi"]]},
+{t:"Ish va energiya",i:[
+["02_mexanik_quvvat.html","Mexanik quvvat"],
+["09_mexanik_ish (1).html","Mexanik ish"],
+["10_energiya_nima (1).html","Energiya nima?"],
+["11_energiya_turlari (2).html","Energiya turlari"],
+["13_energiya_aylanishi (1).html","Energiya aylanishi"],
+["01_energiya_saqlanishi (2).html","Energiyaning saqlanishi"]]},
+{t:"Koinot",i:[
+["04_quyosh_yer_oy (1).html","Quyosh, Yer va Oy"],
+["05_quyosh_sistemasi.html","Quyosh sistemasi"],
+["06_koinot.html","Koinot"],
+["08_amaliy_ish_qutb_yulduzi (1).html","Amaliy ish: Qutb yulduzi"],
+["09_koinotni_organish (2).html","Koinotni o’rganish"],
+["10_astronomiya_tarixi (2).html","Astronomiya tarixi"],
+["11_olamning_fizik_manzarasi (2).html","Olamning fizik manzarasi"]]},
+{t:"Nazorat va loyiha",i:[
+["03_laboratoriya_ish_hisoblash (1).html","Laboratoriya ishi: hisoblash"],
+["07_nazorat_ishi_1 (2).html","Nazorat ishi 1"],
+["12_nazorat_ishi_2 (1).html","Nazorat ishi 2"],
+["14_nazorat_ishi_2 (1).html","Nazorat ishi 2 (qayta)"],
+["12_loyiha_taqdimoti (1).html","Loyiha taqdimoti"],
+["15_xatolar_ustida_ishlash (1).html","Xatolar ustida ishlash"],
+["fizika_3_chorak_BITTA_FAYL.html","3-chorak: bitta fayl"]]}]}
+];
+var list=document.getElementById("list");
+function num(f){var m=f.match(/^(\d+)[-_]/);return m?String(parseInt(m[1],10)):"•";}
+DATA.forEach(function(s){
+  var sec=document.createElement("section");
+  var h=document.createElement("h2");h.textContent=s.h;sec.appendChild(h);
+  s.g.forEach(function(g){
+    var box=document.createElement("div");box.className="grp";
+    if(g.t){var t=document.createElement("h3");t.textContent=g.t;box.appendChild(t);}
+    var ul=document.createElement("ul");
+    g.i.forEach(function(it){
+      var li=document.createElement("li");
+      var a=document.createElement("a");
+      a.className="lesson"+(/nazorat/i.test(it[0])?" test":"");
+      a.href=encodeURI(it[0]);
+      var n=document.createElement("span");n.className="n";n.textContent=num(it[0]);
+      a.appendChild(n);a.appendChild(document.createTextNode(it[1]));
+      li.appendChild(a);ul.appendChild(li);
+    });
+    box.appendChild(ul);sec.appendChild(box);
+  });
+  list.appendChild(sec);
+});
+document.getElementById("q").addEventListener("input",function(e){
+  var q=e.target.value.trim().toLowerCase(),any=false;
+  document.querySelectorAll("li").forEach(function(li){
+    var ok=li.textContent.toLowerCase().indexOf(q)>-1;
+    li.classList.toggle("hide",!ok);if(ok)any=true;
+  });
+  document.querySelectorAll(".grp").forEach(function(b){
+    b.classList.toggle("hide",!b.querySelector("li:not(.hide)"));
+  });
+  document.querySelectorAll("section").forEach(function(s){
+    s.classList.toggle("hide",!s.querySelector("li:not(.hide)"));
+  });
+  document.getElementById("none").classList.toggle("hide",any);
+});
+</script>
+</body>
+</html>
