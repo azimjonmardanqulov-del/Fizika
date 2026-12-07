@@ -1,60 +1,138 @@
+Ohirgi Sozimin Qaytar:
 <!DOCTYPE html>
 <html lang="uz">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fizika 7-sinf</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fizika — 7-sinf darslari</title>
 <style>
-  body{font-family:system-ui,sans-serif;margin:0;background:#f4f6fb;color:#1c2540}
-  header{background:#2447b8;color:#fff;padding:24px 16px;text-align:center}
-  header h1{margin:0;font-size:24px}
-  main{max-width:900px;margin:0 auto;padding:16px}
-  input{width:100%;box-sizing:border-box;padding:12px;font-size:16px;border:1px solid #bbc;border-radius:10px;margin-bottom:16px}
-  h2{margin:24px 0 8px;font-size:18px;color:#2447b8}
-  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px}
-  a{display:block;background:#fff;padding:12px 14px;border-radius:10px;text-decoration:none;color:#1c2540;box-shadow:0 1px 3px rgba(0,0,0,.1)}
-  a:hover{background:#e8eeff}
+:root{--bg:#f1f4fb;--card:#fff;--tx:#141b34;--mu:#5a6482;--bd:#dde3f2}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1226;--card:#161d3a;--tx:#eaeefc;--mu:#9ba6cb;--bd:#2a3460}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;padding-bottom:env(safe-area-inset-bottom)}
+.wrap{max-width:900px;margin:0 auto;padding:0 14px 40px}
+.hero{background:linear-gradient(135deg,#1b2a78,#4b2fa3 55%,#c2410c);color:#fff;padding:calc(26px + env(safe-area-inset-top)) 0 26px;position:relative;overflow:hidden}
+.hero .wrap{display:flex;align-items:center;gap:14px;padding-bottom:0}
+.hero h1{margin:0;font-size:28px;line-height:1.15}
+.hero p{margin:6px 0 0;opacity:.9;font-size:15px}
+.hero svg{width:120px;height:120px;flex:none}
+@media(max-width:480px){.hero svg{width:84px;height:84px}.hero h1{font-size:23px}}
+.stats{display:flex;gap:8px;margin:-18px 0 14px;position:relative}
+.stats div{flex:1;background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:8px;text-align:center}
+.stats b{display:block;font-size:22px}.stats span{font-size:12px;color:var(--mu)}
+#q{width:100%;padding:12px 14px;font-size:16px;border:1px solid var(--bd);border-radius:12px;background:var(--card);color:var(--tx)}
+#q:focus,summary:focus-visible,a:focus-visible{outline:2px solid #4b6bfb;outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;overflow:hidden}
+.ch{display:flex;align-items:center;gap:12px;padding:14px;color:#fff;background:linear-gradient(135deg,var(--a),var(--b))}
+.ch svg{width:54px;height:54px;flex:none}
+.ch h2{margin:0;font-size:19px;line-height:1.2}.ch small{opacity:.9}
+.info{padding:12px 14px;font-size:14.5px}
+.info p{margin:0 0 8px}
+.f{display:inline-block;background:var(--bg);border:1px solid var(--bd);border-radius:8px;padding:2px 9px;margin:2px 4px 2px 0;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px}
+.fact{border-left:4px solid var(--a);padding-left:10px;color:var(--mu)}
+details{border-top:1px solid var(--bd)}
+summary{cursor:pointer;list-style:none;padding:12px 14px;font-weight:600;display:flex;justify-content:space-between}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:20px;line-height:1}details[open] summary::after{content:"–"}
+ul{list-style:none;margin:0;padding:0 8px 8px}
+li a{display:block;padding:9px 8px;border-top:1px solid var(--bd);color:var(--tx);text-decoration:none;word-break:break-word}
+li a:hover{background:var(--bg)}
+li small{color:var(--mu);margin-left:6px}
+.none{padding:0 14px 12px;color:var(--mu);font-size:14px}
+footer{text-align:center;color:var(--mu);font-size:13px;padding:14px}
 </style>
 </head>
 <body>
-<header><h1>Fizika 7-sinf</h1><p>Darslar va nazorat ishlari</p></header>
-<main>
-<input id="q" placeholder="Qidirish...">
-<div id="list"></div>
-</main>
+<div class="hero"><div class="wrap">
+<svg viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="3"><ellipse cx="60" cy="60" rx="50" ry="18"/><ellipse cx="60" cy="60" rx="50" ry="18" transform="rotate(60 60 60)"/><ellipse cx="60" cy="60" rx="50" ry="18" transform="rotate(120 60 60)"/></g><circle cx="60" cy="60" r="9" fill="#ffd166"/><circle cx="108" cy="60" r="5" fill="#8ef"/><circle cx="36" cy="18" r="5" fill="#8ef"/><circle cx="36" cy="102" r="5" fill="#8ef"/></svg>
+<div><h1>Fizika — 7-sinf darslari</h1><p>Mavzular, laboratoriya ishlari, nazorat va BSB / CHSB materiallari</p></div>
+</div></div>
+
+<div class="wrap">
+<div class="stats"><div><b id="n1">–</b><span>jami fayl</span></div><div><b>7</b><span>mavzu bo‘limi</span></div><div><b id="n2">–</b><span>nazorat / test</span></div></div>
+<input id="q" type="search" placeholder="Mavzuni qidirish…" aria-label="Mavzuni qidirish">
+<div class="grid" id="grid"></div>
+<footer id="foot"></footer>
+</div>
+
 <script>
-const groups = {
- "1-chorak": [
-  ["01-fizik-hodisalar.html","Fizik hodisalar"],
-  ["02-muhim-tamoyillar.html","Muhim tamoyillar"],
-  ["03-konikmalar.html","Ko'nikmalar"],
-  ["04-laboratoriya-jihozlari.html","Laboratoriya jihozlari"],
-  ["05-texnika-xavfsizligi.html","Texnika xavfsizligi"],
-  ["06-fizika-va-texnologiya.html","Fizika va texnologiya"],
-  ["07-nazorat-ishi-1.html","Nazorat ishi 1"],
-  ["08-nima-uchun-olchash.html","Nima uchun o'lchash"],
-  ["09-kattaliklar-xbs.html","Kattaliklar va XBS"]
- ],
- "2-chorak": [
-  ["10-uzunlikni-olchash.html","Uzunlikni o'lchash"],
-  ["11-yuzani-olchash.html","Yuzani o'lchash"],
-  ["12-inson-tanasi-uzunligi.html","Inson tanasi uzunligi"],
-  ["13-nazorat-ishi-2.html","Nazorat ishi 2"],
-  ["14-xatolar-ustida-ishlash.html","Xatolar ustida ishlash"]
- ]
-};
-const list=document.getElementById("list"), q=document.getElementById("q");
+var OWNER="azimjonmardanqulov-del", REPO="Fizika";   /* GitHub Pages’da o‘zi aniqlanadi */
+
+/* Har bir bo‘lim: nomi, ranglar, rasm (SVG), haqiqiy ma’lumot, formulalar, fayl nomidagi kalit so‘zlar */
+var T=[
+{k:"hodisa|texnika|tamoyil|fizika-va|fizika va",n:"Fizik hodisalar va fizika",a:"#2563eb",b:"#06b6d4",
+ i:'<g fill="none" stroke="#fff" stroke-width="3"><ellipse cx="32" cy="32" rx="26" ry="9"/><ellipse cx="32" cy="32" rx="26" ry="9" transform="rotate(60 32 32)"/><ellipse cx="32" cy="32" rx="26" ry="9" transform="rotate(120 32 32)"/></g><circle cx="32" cy="32" r="5" fill="#ffd166"/>',
+ d:"«Fizika» so‘zi yunoncha «physis» — tabiat so‘zidan olingan. Hodisalar mexanik, issiqlik, yorug‘lik, tovush va elektr turlariga bo‘linadi.",
+ f:[],x:"Fizikaning asosiy usullari: kuzatish, tajriba va o‘lchash."},
+{k:"olchash|hajm|massa|vaqt|kattaliklar|uzunlik|yuza|inson",n:"O‘lchash va birliklar",a:"#0d9488",b:"#65a30d",
+ i:'<rect x="6" y="20" width="52" height="24" rx="3" fill="#fff"/><g stroke="#0d9488" stroke-width="2"><path d="M14 20v10M22 20v6M30 20v10M38 20v6M46 20v10M54 20v6"/></g>',
+ d:"Xalqaro birliklar tizimi (SI)da 7 ta asosiy birlik bor: metr, kilogramm, sekund, amper, kelvin, mol, kandela.",
+ f:["ρ = m / V","1 L = 1 dm³"],x:"Suvning zichligi taxminan 1000 kg/m³. 1 metr — yorug‘lik vakuumda sekundning 1/299 792 458 qismida bosib o‘tadigan masofa."},
+{k:"harakat|tezlik|grafik",n:"Mexanik harakat va tezlik",a:"#ea580c",b:"#f59e0b",
+ i:'<path d="M8 36h34" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M38 22l18 14-18 14z" fill="#fff"/><path d="M6 24h18M10 48h16" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".7"/>',
+ d:"Tezlik — jism bosib o‘tgan yo‘lning shu yo‘l uchun ketgan vaqtga nisbati. SI da birligi m/s.",
+ f:["v = s / t","s = v · t"],x:"1 m/s = 3,6 km/soat. Ovoz havoda taxminan 340 m/s tezlikda tarqaladi."},
+{k:"kuch|ishqalanish|gravitatsiya|elastik|havo_q|prujina",n:"Kuchlar",a:"#dc2626",b:"#f43f5e",
+ i:'<path d="M8 32l6-8 6 16 6-16 6 16 6-16 6 16 6-8" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><rect x="46" y="22" width="12" height="20" rx="2" fill="#fff"/>',
+ d:"Kuch jismning tezligini yoki shaklini o‘zgartiradi. Birligi — nyuton (N): 1 N = 1 kg·m/s².",
+ f:["F = m · a","F = m · g","F = k · Δx"],x:"Erkin tushish tezlanishi Yerda g ≈ 9,8 m/s². Oyda og‘irlik kuchi Yernikidan taxminan 6 marta kichik."},
+{k:"energiya|mexanik_ish|quvvat|ish",n:"Ish, energiya va quvvat",a:"#7c3aed",b:"#d946ef",
+ i:'<path d="M36 6L16 36h14l-4 22 22-32H34z" fill="#fff"/>',
+ d:"Energiya — jismning ish bajarish qobiliyati; u yo‘qdan paydo bo‘lmaydi va yo‘qolmaydi, faqat bir turdan boshqasiga o‘tadi.",
+ f:["A = F · s","Ek = mv²/2","Ep = mgh","N = A / t"],x:"Birliklar: ish va energiya — joul (J), quvvat — vatt (W). 1 W = 1 J/s."},
+{k:"koinot|quyosh|astronomiya|olam|qutb|oy",n:"Koinot va Quyosh sistemasi",a:"#312e81",b:"#0ea5e9",
+ i:'<circle cx="30" cy="34" r="13" fill="#fff"/><ellipse cx="30" cy="34" rx="26" ry="7" transform="rotate(-20 30 34)" fill="none" stroke="#ffd166" stroke-width="3"/><circle cx="52" cy="10" r="2" fill="#fff"/><circle cx="10" cy="12" r="2" fill="#fff"/>',
+ d:"Quyosh sistemasida 8 ta sayyora bor. Yer Quyoshdan o‘rtacha 149,6 mln km uzoqlikda, Oy esa Yerdan taxminan 384 400 km narida.",
+ f:[],x:"Quyosh nuri Yergacha taxminan 8 daqiqa 20 soniyada yetib keladi. Mirzo Ulug‘bek Samarqandda rasadxona qurdi (XV asr) va 1018 yulduzni o‘z ichiga olgan «Ziji jadidi Ko‘ragoniy» jadvalini tuzdi."},
+{k:"nazorat|bsb|chsb|xatolar|test|kirish",n:"Nazorat, BSB va CHSB",a:"#be123c",b:"#fb923c",
+ i:'<rect x="12" y="8" width="40" height="48" rx="4" fill="#fff"/><path d="M20 30l7 7 15-16" fill="none" stroke="#be123c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>',
+ d:"BSB — bo‘limlar bo‘yicha summativ baholash, CHSB — chorak yakuniy summativ baholash. Bu yerda tayyorlov, nazorat ishlari va xatolar ustida ishlash fayllari.",
+ f:[],x:""}
+];
+
+var FALLBACK=["01-fizik-hodisalar.html","01_kuchlar.html","01_energiya_saqlanishi (2).html","02_mexanik_quvvat.html","03_gravitatsiya_kuchi (2).html","04_ishqalanish_kuchi (1).html","05_quyosh_sistemasi.html","06_elastiklik_kuchi (1).html","06_koinot.html","07-nazorat-ishi-1.html","09-kattaliklar-xbs.html","10-uzunlikni-olchash.html","10_energiya_nima (1).html","fizika_1_hajm.html","fizika_2_massa.html","fizika_3_vaqt.html","fizika_5_tezlik.html","fizika_7_BSB_tayyorlov.html","fizika_7_CHSB_tayyorlov.html"];
+
+var files=[];
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e;}
+function stem(n){return n.replace(/\.html?$/i,"");}
+function title(n){var v="",s=stem(n),m=s.match(/\s*\((\d+)\)\s*$/);if(m){v=m[1];s=s.replace(/\s*\(\d+\)\s*$/,"");}
+  s=s.replace(/^(\d{1,2})[-_]\s*/,"").replace(/^fizika_\d+_/i,"").replace(/[_-]+/g," ").trim();
+  s=s.charAt(0).toUpperCase()+s.slice(1);return [s||stem(n),v];}
+function cardOf(n){var s=stem(n).toLowerCase();
+  if(/nazorat|bsb|chsb|xatolar|test|kirish/.test(s))return 6;
+  for(var i=0;i<6;i++){if(new RegExp(T[i].k).test(s))return i;}
+  return -1;}
 function render(){
-  const s=q.value.toLowerCase(); list.innerHTML="";
-  for(const [g,files] of Object.entries(groups)){
-    const f=files.filter(x=>x[1].toLowerCase().includes(s));
-    if(!f.length) continue;
-    list.insertAdjacentHTML("beforeend",
-      <h2>${g}</h2><div class="grid">+
-      f.map(x=><a href="${encodeURI(x[0])}">${x[1]}</a>).join("")+</div>);
-  }
+  var q=document.getElementById("q").value.trim().toLowerCase(),g=document.getElementById("grid");g.textContent="";
+  var other=files.filter(function(f){return f.c<0;});
+  T.concat(other.length?[{n:"Boshqa fayllar",a:"#475569",b:"#94a3b8",i:'<rect x="14" y="10" width="36" height="44" rx="3" fill="#fff"/>',d:"Boshqa bo‘limlarga tushmagan fayllar.",f:[],x:"",o:1}]:[]).forEach(function(t,idx){
+    var list=files.filter(function(f){return t.o?f.c<0:f.c===idx;});
+    var vis=list.filter(function(f){return !q||(f.t+" "+f.name+" "+t.n).toLowerCase().indexOf(q)>-1;});
+    if(q&&!vis.length)return;
+    list.sort(function(a,b){return a.name.localeCompare(b.name,"uz",{numeric:true});});
+    var c=el("div","card");c.style.setProperty("--a",t.a);c.style.setProperty("--b",t.b);
+    var h=el("div","ch");h.innerHTML='<svg viewBox="0 0 64 64" aria-hidden="true">'+t.i+'</svg>';
+    var w=el("div");w.appendChild(el("h2","",t.n));w.appendChild(el("small","",list.length+" ta material"));h.appendChild(w);c.appendChild(h);
+    var inf=el("div","info");inf.appendChild(el("p","",t.d));
+    if(t.f.length){var p=el("p");t.f.forEach(function(x){p.appendChild(el("span","f",x));});inf.appendChild(p);}
+    if(t.x)inf.appendChild(el("p","fact",t.x));c.appendChild(inf);
+    var d=el("details");d.open=!!q;d.appendChild(el("summary","","Darslar ro‘yxati"));
+    if(!vis.length){d.appendChild(el("p","none","Hozircha fayl yo‘q."));}
+    else{var ul=el("ul");(q?vis:list).forEach(function(f){var li=el("li"),a=el("a");a.href=encodeURIComponent(f.name);a.textContent=f.t;if(f.v)a.appendChild(el("small","","nusxa "+f.v));li.appendChild(a);ul.appendChild(li);});d.appendChild(ul);}
+    c.appendChild(d);g.appendChild(c);});
 }
-q.oninput=render; render();
+function setup(names,note){
+  files=names.filter(function(n){return /\.html?$/i.test(n)&&n.toLowerCase()!=="index.html"&&!/^index/i.test(n);}).map(function(n){var t=title(n);return {name:n,t:t[0],v:t[1],c:cardOf(n)};});
+  document.getElementById("n1").textContent=files.length;
+  document.getElementById("n2").textContent=files.filter(function(f){return f.c===6;}).length;
+  document.getElementById("foot").textContent=note;render();}
+document.getElementById("q").addEventListener("input",render);
+(function(){var h=location.hostname,p=location.pathname.split("/").filter(Boolean),pg=h.slice(-10)===".github.io";
+  var o=pg?h.split(".")[0]:OWNER,r=(pg&&p.length)?p[0]:REPO;
+  fetch("https://api.github.com/repos/"+o+"/"+r+"/contents").then(function(x){if(!x.ok)throw 0;return x.json();})
+  .then(function(it){setup(it.filter(function(i){return i.type==="file";}).map(function(i){return i.name;}),"Ro‘yxat repozitoriydan avtomatik olindi.");})
+  .catch(function(){setup(FALLBACK,"Zaxira ro‘yxat ko‘rsatilmoqda (GitHub API ishlamadi).");});})();
 </script>
 </body>
 </html>
